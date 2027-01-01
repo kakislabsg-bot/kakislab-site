@@ -1,0 +1,2 @@
+# Keep the repository notes off the public website
+RedirectMatch 404 ^/README\.md$
