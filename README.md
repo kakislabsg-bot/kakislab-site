@@ -1,6 +1,6 @@
 # kakislabsg.com
 
-The KakisLab website. This repository holds the finished static pages that Hostinger serves.
+The KakisLab website. This repository holds the finished static pages that Hostinger serves from `main`.
 
 ## How changes go live
 1. Ask Claude for the change in the KakisLab project.
